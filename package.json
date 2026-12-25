@@ -1,0 +1,12 @@
+{
+  "name": "cuentos-que-suenan",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^3.0.5"
+  }
+}

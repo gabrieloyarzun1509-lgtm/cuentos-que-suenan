@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "Cuentos que suenan",
+  "short_name": "Cuentos",
+  "description": "Lee cuentos en voz alta y escucha cómo suenan.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffc629",
+  "theme_color": "#ffc629",
+  "categories": ["kids", "books", "education"],
+  "icons": [
+    { "src": "iconos/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconos/512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "iconos/512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Inventar un cuento", "url": "./#libre" },
+    { "name": "Escribir un cuento", "url": "./#crear" }
+  ]
+}
