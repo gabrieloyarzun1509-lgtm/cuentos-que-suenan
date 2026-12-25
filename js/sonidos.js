@@ -86,7 +86,7 @@
     ['gallo', 'Gallo', 'gallo gallos quiquiriqui kikiriki', 1.7, (h) =>
       [[0, 0.16, 620, 700], [0.22, 0.14, 700, 780], [0.42, 0.24, 780, 950], [0.72, 0.85, 1000, 560]].forEach(([s, d, a, b]) =>
         h.voz([[s, a], [s + d * 0.4, b > a ? b : a * 1.05], [s + d, b]], [[s, 0], [s + 0.03, 0.8], [s + d * 0.7, 0.7], [s + d, 0]], [[1200, 2], [2600, 4]]))],
-    ['pato', 'Pato', 'pato patos patito patitos pata cuac cua', 0.9, (h) =>
+    ['pato', 'Pato', 'pato patos patito patitos cuac cua', 0.9, (h) =>
       veces(3, 0.28, (s) => h.voz([[s, 260], [s + 0.17, 190]], [[s, 0], [s + 0.02, 0.9], [s + 0.12, 0.7], [s + 0.18, 0]], [[1100, 5], [2100, 6]]))],
     ['pajaro', 'Pájaro', 'pajaro pajaros pajarito pajaritos pio trino ave aves', 1.2, (h) =>
       veces(5, 0.21, (s) => { const f = azar(2400, 3300); h.tono('sine', [[s, f], [s + 0.06, f * 1.3], [s + 0.14, f * 0.9]], golpe(s, 0.3, 0.15)); })],

@@ -84,6 +84,13 @@ describe('modo libre y sonidos', () => {
     expect(buscar('mesa')).toBeUndefined();
     expect(buscar('olla')).toBeUndefined(); // no es «ola»
   });
+  it('hay 32 cuentos, sin repetir y con tema y tapa válidos', () => {
+    expect(new Set(CUENTOS.map((c: any) => c.id)).size).toBe(32);
+    for (const c of CUENTOS) {
+      expect(['dormir', 'animales', 'aventura', 'magia', 'risa']).toContain(c.tema);
+      c.tapa.forEach((id: string) => expect(SONIDOS[id], c.id).toBeDefined());
+    }
+  });
   it('toda página de los cuentos tiene algún sonido', () => {
     for (const c of CUENTOS) for (const p of c.paginas) {
       const ids = palabras(p).map(buscar).filter(Boolean);

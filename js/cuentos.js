@@ -2,7 +2,7 @@
    las palabras del texto (ver la lista en sonidos.js). */
 globalThis.CUENTOS = [
   {
-    id: 'granja', titulo: 'La granja que no podía dormir', cielo: 'noche', tapa: ['noche', 'vaca', 'caballo', 'oveja'],
+    id: 'granja', titulo: 'La granja que no podía dormir', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'vaca', 'caballo', 'oveja'],
     paginas: [
       'Era de noche en la granja y todos querían descansar. Pero alguien hacía ruido. ¿Quién sería?',
       '—¡Muuu! —dijo la vaca—. Yo no soy, yo solo busco mi manta. Entonces el perro levantó una oreja y ladró: ¡guau, guau!',
@@ -13,7 +13,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'tormenta', titulo: 'Tito y la tormenta', cielo: 'gris', tapa: ['trueno', 'lluvia', 'gato', 'puerta'],
+    id: 'tormenta', titulo: 'Tito y la tormenta', cielo: 'gris', tema: 'aventura', tapa: ['trueno', 'lluvia', 'gato', 'puerta'],
     paginas: [
       'Tito vivía en una casa pequeña al final del camino. Una tarde, el viento empezó a mover las cortinas.',
       'Primero llegó la lluvia, despacito. Después, ¡pum!, un trueno enorme. El corazón de Tito saltó como un conejo.',
@@ -24,7 +24,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'tren', titulo: 'El tren que quería ver el mar', cielo: 'dia', tapa: ['abeja', 'tren', 'mar', 'buho'],
+    id: 'tren', titulo: 'El tren que quería ver el mar', cielo: 'dia', tema: 'aventura', tapa: ['abeja', 'tren', 'mar', 'buho'],
     paginas: [
       'Había una vez un tren rojo que cruzaba montañas todos los días. Pero nunca, nunca, había visto el mar.',
       'Una mañana sonó la campana de la estación. —Hoy cambiamos de ruta —dijo la maquinista, y le guiñó un ojo.',
@@ -35,7 +35,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'leon', titulo: 'El león que perdió su voz', cielo: 'tarde', tapa: ['pajaro', 'leon', 'rana', 'tambor'],
+    id: 'leon', titulo: 'El león que perdió su voz', cielo: 'tarde', tema: 'animales', tapa: ['pajaro', 'leon', 'rana', 'tambor'],
     paginas: [
       'Una mañana, el león abrió la boca para saludar a la selva. Pero no salió nada. ¡Había perdido la voz!',
       'Probó la voz del pájaro, pero le quedaba muy finita. Probó la de la rana, y le dieron cosquillas en la lengua.',
@@ -46,7 +46,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'vaca', titulo: 'La vaca que quería volar', cielo: 'dia', tapa: ['pajaro', 'vaca', 'viento', 'aplauso'],
+    id: 'vaca', titulo: 'La vaca que quería volar', cielo: 'dia', tema: 'animales', tapa: ['pajaro', 'vaca', 'viento', 'aplauso'],
     paginas: [
       'En un campo muy verde vivía Matilde, una vaca con un sueño enorme. Quería volar como un pájaro.',
       'Primero se ató dos hojas gigantes a los costados. Corrió, saltó y… ¡muuu! Cayó sentada en un charco.',
@@ -57,7 +57,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'luna', titulo: 'La luna no quiere apagarse', cielo: 'noche', tapa: ['noche', 'rana', 'perro', 'gato'],
+    id: 'luna', titulo: 'La luna no quiere apagarse', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'rana', 'perro', 'gato'],
     paginas: [
       'Una noche, la luna decidió que no se iría a acostar. —Quiero jugar un ratito más —dijo.',
       'Alumbró tanto que nadie podía cerrar los ojos. El perro le ladró. El gato se tapó con la cola.',
@@ -68,7 +68,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'caballo', titulo: 'Veloz, el caballo lento', cielo: 'tarde', tapa: ['pajaro', 'caballo', 'oveja', 'campana'],
+    id: 'caballo', titulo: 'Veloz, el caballo lento', cielo: 'tarde', tema: 'animales', tapa: ['pajaro', 'caballo', 'oveja', 'campana'],
     paginas: [
       'Había un caballo que se llamaba Veloz, pero era el más lento de todos. Se detenía a oler cada flor.',
       'El día de la gran carrera sonó la campana. Todos salieron disparados. Veloz salió… caminando.',
@@ -79,7 +79,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'bruja', titulo: 'La puerta del árbol viejo', cielo: 'tarde', tapa: ['magia', 'puerta', 'fuego', 'rana'],
+    id: 'bruja', titulo: 'La puerta del árbol viejo', cielo: 'tarde', tema: 'magia', tapa: ['magia', 'puerta', 'fuego', 'rana'],
     paginas: [
       'En el medio del bosque había un árbol con una puerta diminuta. Nadie sabía quién vivía ahí.',
       'Una niña llamada Inés se agachó y golpeó con un dedo: toc, toc. Adentro se oyeron unos pasos muy chiquitos.',
@@ -90,7 +90,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'barco', titulo: 'El barco de papel', cielo: 'dia', tapa: ['lluvia', 'mar', 'rana', 'campana'],
+    id: 'barco', titulo: 'El barco de papel', cielo: 'dia', tema: 'aventura', tapa: ['lluvia', 'mar', 'rana', 'campana'],
     paginas: [
       'Después de la lluvia, Tomás hizo un barco de papel y lo puso en un charco. —Buen viaje —le dijo.',
       'El barco bajó por la calle como por un río. Una rana subió a bordo y se nombró capitana.',
@@ -101,7 +101,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'orquesta', titulo: 'La orquesta de la cocina', cielo: 'dia', tapa: ['aplauso', 'tambor', 'gato', 'campana'],
+    id: 'orquesta', titulo: 'La orquesta de la cocina', cielo: 'dia', tema: 'risa', tapa: ['aplauso', 'tambor', 'gato', 'campana'],
     paginas: [
       'El domingo la abuela no tenía tambor, pero tenía una olla. ¡Pum, pum, pum! Así empezó todo.',
       'Camila tomó dos tapas y las hizo chocar. El abuelo encontró una campana de cuando era chico.',
@@ -112,7 +112,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'dragon', titulo: 'El dragón que tenía frío', cielo: 'gris', tapa: ['viento', 'fuego', 'corazon', 'oveja'],
+    id: 'dragon', titulo: 'El dragón que tenía frío', cielo: 'gris', tema: 'magia', tapa: ['viento', 'fuego', 'corazon', 'oveja'],
     paginas: [
       'En lo alto de una montaña vivía un dragón pequeño. Cuando estornudaba, sonaba como un trueno, y todos creían que era feroz. En verdad, solo tenía frío.',
       'El viento entraba en su cueva y le helaba la nariz. Quería encender un fuego, pero solo le salían burbujas.',
@@ -123,7 +123,7 @@ globalThis.CUENTOS = [
     ],
   },
   {
-    id: 'silencio', titulo: 'En busca del silencio', cielo: 'noche', tapa: ['noche', 'mar', 'auto', 'viento'],
+    id: 'silencio', titulo: 'En busca del silencio', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'mar', 'auto', 'viento'],
     paginas: [
       'Bruno quería escuchar el silencio. Nunca lo había oído, porque en su ciudad siempre sonaba alguna bocina.',
       'Se subió con su papá a un auto y viajaron lejos, donde terminan las calles. —Aquí tiene que estar —dijo Bruno.',
@@ -131,6 +131,226 @@ globalThis.CUENTOS = [
       'Subieron a un cerro, y el viento les contó un secreto. Bruno suspiró. —El silencio no existe, papá.',
       'El papá lo abrazó. Bruno apoyó la oreja en su pecho y oyó un corazón tranquilo: pum, pum… pum, pum.',
       'Bruno sonrió y cerró los ojos. No era el silencio. Era algo mucho mejor. Y se quedó dormido.',
+    ],
+  },
+  {
+    id: 'oveja-cuenta', titulo: 'La oveja que contaba niños', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'oveja', 'perro', 'viento'],
+    paginas: [
+      'Los niños cuentan ovejas para dormir. Pero Lana era una oveja, y no sabía qué contar.',
+      '—Cuenta estrellas —le dijo el perro. Lana contó hasta siete, y una nube tapó las demás.',
+      '—Cuenta gotas —le dijo la lluvia. Pero las gotas corrían tan rápido que se mareó.',
+      '—Cuenta mis pasos —le ofreció el caballo. Uno, dos, tres… y el caballo se durmió antes que ella.',
+      'Entonces Lana miró hacia el pueblo. En cada ventana había un niño en pijama. Uno, dos, tres… El viento le ayudaba a llevar la cuenta.',
+      'Iba en el número treinta y dos cuando se le cerraron los ojos. Y tú, que escuchas esta noche, eras justo el treinta y dos.',
+    ],
+  },
+  {
+    id: 'faro', titulo: 'El faro que guiñaba un ojo', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'mar', 'campana', 'viento'],
+    paginas: [
+      'En la punta de una roca vivía un faro muy viejo. Cada noche guiñaba su ojo de luz sobre el mar.',
+      'Guiño, y los barcos sabían por dónde ir. Guiño, y las olas brillaban como peces de plata.',
+      'Una noche de niebla, la luz no alcanzaba. Un barquito perdido hacía sonar su campana, muy bajito.',
+      'El faro respiró hondo y le pidió ayuda al viento. —Sopla suave —le dijo—, solo un poquito.',
+      'El viento apartó la niebla como quien abre una cortina. Guiño, guiño. El barquito encontró su casa.',
+      'Ahora el mar está tranquilo. El faro guiña despacio, cada vez más despacio. Guiño… guiño… Buenas noches.',
+    ],
+  },
+  {
+    id: 'manta', titulo: 'La manta de los sueños', cielo: 'noche', tema: 'dormir', tapa: ['noche', 'gato', 'lluvia', 'corazon'],
+    paginas: [
+      'La abuela de Emilia tejía una manta junto al fuego. —Le pongo un poco de todo lo que da sueño —decía.',
+      'Primero le puso el ronroneo del gato, que se había acostado encima del ovillo.',
+      'Después le puso el sonido de la lluvia sobre el techo. Lo ató con un nudo para que no se escapara.',
+      'Le puso el canto de los grillos, el olor del pan y un pedacito de luna.',
+      'Al final le puso un latido de su propio corazón. —Este es el secreto —dijo bajito.',
+      'Emilia se tapó hasta la nariz. Bajo esa manta, ninguna noche es demasiado oscura. Shhh. Ya está soñando.',
+    ],
+  },
+  {
+    id: 'oso', titulo: 'El oso que no encontraba su cama', cielo: 'tarde', tema: 'dormir', tapa: ['rana', 'fuego', 'pajaro', 'puerta'],
+    paginas: [
+      'Llegó el frío, y al oso Bruno le dio sueño. Pero su cueva estaba llena de hojas, y un pájaro dormía en su almohada.',
+      'Probó dormir junto a la laguna. Croac, dijo la rana. Croac, dijo la prima de la rana. Imposible.',
+      'Probó dormir en la copa de un árbol, pero el viento lo mecía demasiado y le daba risa.',
+      'Cansado, golpeó una puerta pequeña: toc, toc, toc. Abrió un conejo con gorro de lana.',
+      '—Pasa, hay lugar junto al fuego —dijo el conejo. El oso entró de lado, porque de frente no cabía.',
+      'El conejo le prestó una bufanda. El oso le prestó su calor. Y así, los dos dormidos, pasaron todo el invierno.',
+    ],
+  },
+  {
+    id: 'gato-pintor', titulo: 'El gato pintor', cielo: 'dia', tema: 'risa', tapa: ['gato', 'perro', 'pajaro', 'aplauso'],
+    paginas: [
+      'Michi era un gato que pintaba con la cola. La metía en la pintura, giraba, y ¡listo!, un cuadro.',
+      'Pintó la pared de azul. Pintó la mesa de verde. Pintó al perro de amarillo, y el perro no se dio cuenta.',
+      'Un pájaro se posó en la ventana para mirar. Cuando se fue, tenía lunares.',
+      'Entonces volvió la señora Rosa. Abrió la puerta, miró todo y se quedó sin palabras. ¡Miau!, dijo Michi, muy orgulloso.',
+      'La señora Rosa tomó una esponja. Después tomó un pincel. Miró al perro, que movía la cola amarilla… y dejó la esponja.',
+      'Hoy la casa es un museo. La gente entra, mira al perro amarillo y termina siempre en un aplauso.',
+    ],
+  },
+  {
+    id: 'sopa', titulo: 'La sopa que hacía ruido', cielo: 'dia', tema: 'risa', tapa: ['tambor', 'fuego', 'rana', 'tren'],
+    paginas: [
+      'Papá puso la sopa al fuego, y la sopa dijo: glup. —¿Escuchaste eso? —preguntó Leo.',
+      'Papá le echó una zanahoria. La sopa dio un golpe, como un tambor: ¡pom!',
+      'Leo le echó arvejas. La sopa empezó a croar como una rana. Papá miró dentro. No había ninguna rana.',
+      'Le echaron fideos, y la sopa resopló como un tren que sube una montaña. ¡La tapa bailaba!',
+      '—Creo que tiene hambre —dijo Leo. Así que le dieron una cucharada de sopa a la sopa. El tren se detuvo. Silencio total.',
+      'Se la comieron toda, y estaba riquísima. Pero esa noche, a papá le sonó la panza: glup.',
+    ],
+  },
+  {
+    id: 'sombrero', titulo: 'El sombrero que se escapó', cielo: 'dia', tema: 'risa', tapa: ['viento', 'vaca', 'auto', 'oveja'],
+    paginas: [
+      'Don Ramiro tenía un sombrero muy elegante. Una mañana, el viento se lo robó de la cabeza.',
+      'El sombrero voló por la plaza y aterrizó en un auto. —¡Alto ahí! —gritó don Ramiro, y corrió detrás.',
+      'Del auto saltó a una vaca. A la vaca le quedaba precioso, y no quería devolverlo.',
+      'De la vaca pasó a una oveja, de la oveja a un caballo, y del caballo a la estatua de un general.',
+      'Don Ramiro se sentó, muerto de cansancio. Una niña que pasaba le regaló una campana. —Póngasela al sombrero —le dijo.',
+      'Desde entonces, cuando el sombrero se escapa, suena la campana. Y don Ramiro, que ahora corre muchísimo, ya ganó dos medallas.',
+    ],
+  },
+  {
+    id: 'hipo', titulo: 'El hipo de la jirafa', cielo: 'tarde', tema: 'risa', tapa: ['leon', 'tambor', 'trueno', 'raton'],
+    paginas: [
+      'A la jirafa le dio hipo. Y como su cuello es tan largo, el hipo tardaba un minuto en salir. ¡Hip! Un pájaro casi se cayó de la rama.',
+      '—Hay que asustarla —dijo el león, y lanzó un rugido. La jirafa lo miró desde arriba. ¡Hip!',
+      'Los monos tocaron el tambor. El elefante se puso de cabeza. Hasta el cielo ayudó con un trueno. ¡Hip!',
+      'Entonces llegó un ratón con un vaso de agua. Subió, subió y subió por aquel cuello interminable.',
+      'Cuando el ratón llegó a la oreja, no le dio el agua. Le contó un chiste. La jirafa se rio tanto que el hipo se cayó.',
+      '¿Y cuál era el chiste? Nadie lo sabe. El ratón se fue silbando. Pero el león, desde ese día… ¡hip!',
+    ],
+  },
+  {
+    id: 'zapatos', titulo: 'Los zapatos bailarines', cielo: 'dia', tema: 'magia', tapa: ['pasos', 'magia', 'aplauso', 'puerta'],
+    paginas: [
+      'En una feria, Julián encontró unos zapatos rojos. —Tienen magia —le advirtió el vendedor—. No los contradigas.',
+      'Se los puso, y sus pasos sonaron distinto. Tac, tac, taratac. ¡Los zapatos querían bailar!',
+      'Bailó en la vereda. Bailó en la panadería. Subió la escalera bailando y abrió la puerta con una vuelta.',
+      'Al principio le dio vergüenza. Pero una señora empezó a mover los hombros, y el cartero golpeó su bolso como un tambor.',
+      'Al rato bailaba toda la calle. Hasta el perro del carnicero giraba sobre dos patas.',
+      'Cuando se sacó los zapatos, Julián dio unos pasos descalzo. Tac, tac, taratac. El aplauso fue enorme. La música ya era suya.',
+    ],
+  },
+  {
+    id: 'varita', titulo: 'La varita desobediente', cielo: 'noche', tema: 'magia', tapa: ['magia', 'gato', 'vaca', 'lluvia'],
+    paginas: [
+      'La maga Aurora tenía una varita que nunca hacía caso. Le pedía una flor, y le daba un calcetín.',
+      '—Quiero un conejo —pidió Aurora. ¡Muuu! Apareció una vaca en medio de la sala.',
+      '—Quiero que se vaya la vaca. Y empezó a caer una lluvia de botones. El gato estaba encantado.',
+      'Aurora se sentó en el suelo. —¿Y tú qué quieres hacer? —le preguntó. Nadie le había preguntado eso jamás a una varita.',
+      'La varita tembló de alegría. Dibujó un corazón en el aire, y todo volvió a su lugar.',
+      'Ahora trabajan juntas: un día elige la maga, y al otro, la varita. Los martes hay vaca.',
+    ],
+  },
+  {
+    id: 'semilla', titulo: 'La semilla de música', cielo: 'dia', tema: 'magia', tapa: ['pajaro', 'viento', 'lluvia', 'tambor'],
+    paginas: [
+      'Sofía encontró una semilla que zumbaba. La acercó a su oreja. ¡Sonaba como un tambor chiquitito!',
+      'La plantó en una maceta y esperó. Cada mañana la saludaba, y cada tarde le contaba un chiste. Un pájaro venía a escuchar.',
+      'Vino la lluvia y le dio de beber. Vino el sol y le hizo cosquillas en la tierra.',
+      'Un día salió un brote, y después un árbol pequeño. En lugar de hojas, tenía campanas.',
+      'Cuando el viento lo movía, sonaba una canción. Un pájaro se la aprendió y la llevó muy lejos.',
+      'Si alguna vez oyes a un pájaro cantar algo que no conoces, quizás viene del árbol de Sofía.',
+    ],
+  },
+  {
+    id: 'sirena', titulo: 'El pueblo bajo el mar', cielo: 'gris', tema: 'magia', tapa: ['mar', 'campana', 'corazon', 'puerta'],
+    paginas: [
+      'Cuando el mar está en calma, los pescadores dicen que se oye una campana debajo del agua.',
+      'Amanda no lo creía. Un día acercó la oreja a las olas. ¡Talán, talán! Alguien la saludaba desde abajo.',
+      'Era un niño con escamas verdes. —¿Quieres conocer mi pueblo bajo el mar? —preguntó, y le prestó una burbuja para respirar.',
+      'Las casas eran caracolas. Cada puerta era una almeja que bostezaba. Un pulpo barría la plaza con ocho escobas.',
+      '—¿Es verdad que arriba hay algo llamado viento? —preguntó el niño. Amanda sopló dentro de la burbuja y se lo regaló.',
+      'Volvió a casa con el pelo lleno de sal. Y cuando pone la mano en su corazón, todavía oye la campana.',
+    ],
+  },
+  {
+    id: 'zorro', titulo: 'El zorro que coleccionaba sonidos', cielo: 'tarde', tema: 'animales', tapa: ['rana', 'caballo', 'pasos', 'fuego'],
+    paginas: [
+      'El zorro Rufino no juntaba piedras ni plumas. Juntaba sonidos, y los guardaba en frascos de vidrio. El del viento tenía doble tapa.',
+      'Tenía el croar de una rana. Tenía el galope de un caballo. Tenía sus propios pasos sobre hojas secas.',
+      'En el estante más alto guardaba el fuego de una noche de campamento, que todavía hacía chispas.',
+      'Un día llegó una liebre muy triste. —Olvidé cómo sonaba el mar donde nací —le dijo.',
+      'Rufino buscó y buscó. Al fondo encontró un frasco azul. Lo abrió despacito, y las olas llenaron el bosque.',
+      'La liebre suspiró con el corazón contento. Rufino guardó ese suspiro en un frasco nuevo. Es su favorito.',
+    ],
+  },
+  {
+    id: 'tortuga', titulo: 'La tortuga y la lluvia', cielo: 'gris', tema: 'animales', tapa: ['lluvia', 'trueno', 'rana', 'pajaro'],
+    paginas: [
+      'A nadie le gustaba la lluvia, menos a la tortuga Olivia. Ella siempre llevaba el techo puesto.',
+      'Sonó un trueno, y todos corrieron. Olivia no. Olivia sacó la cabeza y abrió la boca para probar las gotas.',
+      '—¡Ayuda! —pio un pájaro empapado. —Hay lugar bajo mi borde —dijo Olivia, y se acomodó.',
+      'Después llegó un caracol. Después, dos hormigas y media, porque una venía muy abajo. La lluvia no los tocaba.',
+      'Una rana se subió arriba y tocó una canción sobre el caparazón. Plip, plop, croac.',
+      'Cuando paró de llover, nadie quería irse. —Mañana llueve otra vez —prometió Olivia. Y por primera vez, todos se alegraron.',
+    ],
+  },
+  {
+    id: 'perro-cartero', titulo: 'Canela, la perra cartera', cielo: 'dia', tema: 'animales', tapa: ['perro', 'puerta', 'oveja', 'aplauso'],
+    paginas: [
+      'Canela era la perra del cartero. Un día él se resfrió, y ella salió con el bolso al hombro. ¡Guau!',
+      'En la primera casa rasguñó la puerta. —¡Una carta de mi hermano! —gritó doña Eva, y le dio una galleta.',
+      'En el campo, una oveja recibió una postal. No sabía leer, así que se la comió. Le pareció muy sabrosa.',
+      'Quedaba una carta sin dirección. Canela la olió. Olía a pasto, a manzana y a caballo.',
+      'Siguió el olor hasta una casita azul. Allí vivía un niño nuevo que no tenía amigos. La carta decía: ¿Quieres jugar? Canela agregó: ¡guau!',
+      'Hoy el cartero ya está sano, pero Canela sigue repartiendo. El pueblo la recibe siempre con un aplauso.',
+    ],
+  },
+  {
+    id: 'elefante', titulo: 'El elefante de pasos suaves', cielo: 'tarde', tema: 'animales', tapa: ['pasos', 'leon', 'tambor', 'pajaro'],
+    paginas: [
+      'Cuando el elefante Tomasín caminaba, temblaba la selva. Sus pasos sonaban como un tambor gigante.',
+      '—¡Más despacio! —pedía el león, que intentaba dormir la siesta. Tomasín se ponía colorado hasta la trompa.',
+      'Practicó en puntas de pie. Practicó sobre almohadas de musgo. Aun así, sus pasos hacían ¡pum, pum, pum!',
+      'Una tarde encontró un huevo en medio del sendero. Se quedó muy quieto. Entonces oyó un crac, y nació un pájaro.',
+      'Tomasín levantó una pata y la bajó suave como una pluma. Después la otra. No se movió ni una hoja. El pájaro ni parpadeó.',
+      'El pajarito lo siguió a todas partes. Y la selva descubrió que los más grandes también pueden ser los más delicados.',
+    ],
+  },
+  {
+    id: 'isla', titulo: 'La isla que se movía', cielo: 'dia', tema: 'aventura', tapa: ['mar', 'viento', 'tambor', 'corazon'],
+    paginas: [
+      'La capitana Nina navegaba buscando un tesoro. Al amanecer vio una isla que no estaba en ningún mapa del mar.',
+      'Bajó con su pala y su perro. La arena era tibia, y el suelo sonaba raro: pum, pum… como un tambor.',
+      'Cavó un hoyo pequeño, y la isla se rio. ¡Tenía cosquillas! El perro ladró, y de pronto la isla lanzó un chorro de agua hacia el cielo.',
+      '—¡No es una isla! —gritó Nina—. ¡Es una ballena! El viento le voló el sombrero de la sorpresa.',
+      '—Todos me clavan palos y banderas —suspiró la ballena—. Nunca nadie me saluda. Las olas se quedaron quietas. Nina se arrodilló y le dio un abrazo.',
+      'Oyó latir aquel corazón enorme, más grande que un auto. Y dibujó en su mapa: aquí vive una amiga.',
+    ],
+  },
+  {
+    id: 'cueva', titulo: 'La cueva del eco', cielo: 'gris', tema: 'aventura', tapa: ['pasos', 'noche', 'leon', 'corazon'],
+    paginas: [
+      'Lucas y Maite entraron a una cueva con una linterna. Sus pasos se repetían: tac, tac… tac, tac.',
+      '—¡Hola! —gritó Lucas. —¡Hola!… hola… hola —contestó la cueva. A los dos les saltó el corazón.',
+      '—¿Hay alguien? —preguntó Maite. —Alguien… alguien —dijo la cueva. Entonces se oyó algo como un rugido.',
+      'La linterna se apagó. Estaba oscuro como la noche más oscura. Se tomaron de la mano. —Yo estoy contigo —dijo Maite.',
+      '—Contigo… contigo… —repitió la cueva, muy suave. Y de repente, el corazón se les calmó.',
+      'El rugido era una cascada escondida, llena de luces verdes. —¡Gracias! —gritaron al salir. Y la cueva, contenta, aplaudió con su eco.',
+    ],
+  },
+  {
+    id: 'cohete', titulo: 'El cohete de cartón', cielo: 'noche', tema: 'aventura', tapa: ['noche', 'magia', 'perro', 'campana'],
+    paginas: [
+      'Con tres cajas y mucha cinta, Vicente construyó un cohete. El perro era el copiloto. ¡Guau!, que significa: todo listo.',
+      'Tres, dos, uno… ¡despegue! Pasaron junto a las estrellas, que tintineaban como copas.',
+      'En un planeta azul llovía hacia arriba. En un planeta rojo, el viento peinaba montañas de azúcar.',
+      'En el planeta más chiquito vivía un señor que tocaba una campana. —Es para no sentirme solo —explicó.',
+      'Vicente le dejó un dibujo de su familia. El señor le dio una piedra que brillaba. —Para que me saludes cada noche.',
+      '—¡A comer! —llamó mamá. El perro salió primero. Vicente bajó del cohete, con la piedra apretada en el puño. Todavía estaba tibia.',
+    ],
+  },
+  {
+    id: 'mapa', titulo: 'El mapa del abuelo', cielo: 'tarde', tema: 'aventura', tapa: ['tren', 'caballo', 'puerta', 'aplauso'],
+    paginas: [
+      'El abuelo le regaló a Clara un mapa doblado en ocho. En la ventana cantaba un pájaro. —Busca el tesoro —le dijo—. Yo voy contigo.',
+      'Primero tomaron un tren hasta el pueblo de los techos rojos. Allí el abuelo compró dos helados. —Pista uno —dijo.',
+      'Después siguieron a caballo por la orilla del río. El abuelo cantó todas las canciones que sabía. —Pista dos.',
+      'Al final llegaron a una casa vacía con una puerta verde. —Aquí nací yo —dijo el abuelo, y le contó todo.',
+      'Cantaron los primeros grillos. Clara miró el mapa, preocupada. —Se hizo tarde, y no encontramos el tesoro. El abuelo le guiñó un ojo.',
+      'Entonces Clara lo entendió, y el corazón le hizo un salto. El tesoro era el día entero. Y dobló el mapa, para volver a empezar.',
     ],
   },
 ];

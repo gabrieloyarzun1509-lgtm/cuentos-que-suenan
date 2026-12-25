@@ -29,6 +29,9 @@ button:disabled{opacity:.35;cursor:default}
 .portada{display:grid;gap:12px;margin-bottom:24px}
 .portada p{margin:0;max-width:56ch}
 .estante{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:22px;padding:0;margin:0;list-style:none}
+.temas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.temas button{min-height:44px;padding:6px 16px;background:var(--papel);color:var(--tinta);font-size:16px}
+.temas button[aria-pressed=true]{background:var(--rojo);color:#fff}
 .tapa{display:block;background:var(--papel);color:inherit;text-decoration:none;border-radius:8px 20px 20px 8px;overflow:hidden;border-left:12px solid var(--rojo);transition:transform .2s}
 .tapa:hover{transform:translateY(-4px) rotate(-.5deg)}
 .tapa svg{display:block;width:100%;aspect-ratio:16/9}

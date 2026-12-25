@@ -238,12 +238,17 @@
   }
 
   // ---- Pantallas ----
+  const TEMAS = { todos: 'Todos', dormir: 'Para dormir', animales: 'Animales', aventura: 'Aventuras', magia: 'Magia', risa: 'Para reír', propios: 'Míos' };
+  let tema = 'todos';
+  const delTema = (c) => tema === 'todos' || (tema === 'propios' ? propios.includes(c) : c.tema === tema);
   const PANTALLAS = {
     biblioteca() {
+      if (tema === 'propios' && !propios.length) tema = 'todos';
       vista.innerHTML = `
         <div class="portada"><h1>Tú lees, el cuento suena</h1>
         <p>Elige un cuento y léelo en voz alta. Cuando digas «perro», ladra. Cuando digas «lluvia», llueve.</p></div>
-        <ul class="estante">${todos().map((c) => `<li><a class="tapa" href="#leer-${esc(c.id)}">${Dibujos.escena(c.tapa || idsDe(c.titulo + ' ' + c.paginas.join(' ')).slice(0, 4), c.cielo).replaceAll('#cielo', '#cielo-' + c.id).replace('id="cielo"', `id="cielo-${esc(c.id)}"`).replace(/ role="(button|group)"| tabindex="0"| aria-label="[^"]*"/g, '').replace('<svg', '<svg aria-hidden="true"')}<h2>${esc(c.titulo)}</h2></a>
+        <div class="temas" role="group" aria-label="Temas">${Object.entries(TEMAS).filter(([t]) => t !== 'propios' || propios.length).map(([t, n]) => `<button type="button" data-tema="${t}" aria-pressed="${t === tema}">${n}</button>`).join('')}</div>
+        <ul class="estante">${todos().filter(delTema).map((c) => `<li><a class="tapa" href="#leer-${esc(c.id)}">${Dibujos.escena(c.tapa || idsDe(c.titulo + ' ' + c.paginas.join(' ')).slice(0, 4), c.cielo).replaceAll('#cielo', '#cielo-' + c.id).replace('id="cielo"', `id="cielo-${esc(c.id)}"`).replace(/ role="(button|group)"| tabindex="0"| aria-label="[^"]*"/g, '').replace('<svg', '<svg aria-hidden="true"')}<h2>${esc(c.titulo)}</h2></a>
           ${propios.includes(c) ? `<div class="propio"><button class="suave" type="button" data-editar="${esc(c.id)}">Editar</button><button class="suave" type="button" data-borrar="${esc(c.id)}">Borrar</button></div>` : ''}</li>`).join('')}</ul>
         <p class="nota pie">El micrófono solo se enciende cuando lo pides. La app no graba nada, pero la voz se envía al servicio del navegador, o al de Claude si la abres ahí, para convertirla en texto.</p>`;
     },
@@ -309,6 +314,13 @@
 
   // ---- Toques y teclado ----
   vista.addEventListener('click', (e) => {
+    const t = e.target.closest('[data-tema]');
+    if (t) {
+      tema = t.dataset.tema;
+      PANTALLAS.biblioteca();
+      vista.querySelector(`[data-tema="${tema}"]`).focus({ preventScroll: true });
+      return;
+    }
     const b = e.target.closest('[data-editar],[data-borrar]');
     if (b?.dataset.editar) {
       const c = propios.find((x) => x.id === b.dataset.editar);
