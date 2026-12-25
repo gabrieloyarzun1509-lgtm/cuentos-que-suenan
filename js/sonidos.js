@@ -162,7 +162,7 @@
     activa.split(' ').forEach((w) => LEXICO.set(w, id));
   }
   // "muuuu" o "miaaau" también valen
-  const buscar = (w) => LEXICO.get(w) || LEXICO.get(w.replace(/(.)\1{2,}/g, '$1$1')) || LEXICO.get(w.replace(/(.)\1+/g, '$1'));
+  const buscar = (w) => LEXICO.get(w) || LEXICO.get(w.replace(/(.)\1{2,}/g, '$1$1')) || LEXICO.get(w.replace(/([aeiou])\1+/g, '$1'));
 
   // Se descargan y descifran al abrir la app, para que suenen sin espera.
   const GRABADOS = 'perro gato vaca oveja pajaro leon rana caballo lluvia trueno viento mar fuego noche campana puerta pasos tren auto magia aplauso tambor corazon'.split(' ');

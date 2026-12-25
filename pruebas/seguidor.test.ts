@@ -82,6 +82,7 @@ describe('modo libre y sonidos', () => {
     expect(buscar('muuuuu')).toBe('vaca');
     expect(buscar('miaaau')).toBe('gato');
     expect(buscar('mesa')).toBeUndefined();
+    expect(buscar('olla')).toBeUndefined(); // no es «ola»
   });
   it('toda página de los cuentos tiene algún sonido', () => {
     for (const c of CUENTOS) for (const p of c.paginas) {

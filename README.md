@@ -3,7 +3,7 @@
 App para leer cuentos infantiles en voz alta. Escucha por el micrófono, marca lo
 que se va leyendo y reproduce el sonido de cada palabra cuando se dice.
 
-- **Cuentos:** cuatro cuentos originales; la página avanza sola al terminarla.
+- **Cuentos:** doce cuentos originales; la página avanza sola al terminarla.
 - **Inventar:** se habla libremente y lo que se nombra aparece y suena.
 - **Escribir:** cuentos propios, guardados solo en ese navegador.
 
